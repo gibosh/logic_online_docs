@@ -6,7 +6,6 @@ audience: external
 status: draft
 version: 1.3.0
 last-reviewed: 2026-09-22
-blocked-reason: Corrected 2026-09-22 – the float-implied finish formula was documented as a fixed 1.4x (7/5) weekend conversion; commit 0f34cc92 (2026-09-10, "project through imported working calendars") replaced that with walking the projected negative float forward through the project's own imported calendar, so the old formula gives a materially wrong date on any 6- or 7-day construction calendar. Also added a previously-undocumented caveat: earned schedule matches by activity_id against the baseline set, so scope added after baseline is invisible to SPI(t) in either direction. Two stale code comments describing the old "business days Mon–Fri" assumption (README.md and earnedSchedule.ts's docblock in frontend/src/analytics/ProjectFloatCheck/) were also fixed in the app repo, separately from this docs change. Still not checked against the running app. Confirm chart interaction/hover behaviour before promoting to complete.
 ---
 
 There are two established ways to estimate when a project will really finish, and each can mislead on its own:
@@ -62,6 +61,6 @@ An SPI(t) of 1.0 means progress is exactly at the baseline's pace, and below 1.0
 > S-curve finish = current data date + (remaining baseline working days ÷ SPI(t)), converted to a calendar date
 > Early/late bounds use the same formula with SPI(t) + 0.08 and SPI(t) − 0.08 in place of SPI(t)
 
-**This side can also read optimistically for a second reason.** Actual progress is matched to the baseline by activity ID, and the baseline's activity count is the denominator throughout, so earned schedule can't see any activity added after the baseline was set: it's counted neither as remaining work nor as done. Scope added since the baseline doesn't move SPI(t) either way.
+**Scope added after the baseline.** Actual progress is matched to the baseline by activity ID, and the baseline's activity count is the denominator throughout. Activities added after the baseline was set count neither as remaining work nor as done, so added scope doesn't move SPI(t). On a project that has grown since the baseline, read this side alongside the float-implied finish.
 
 The two bounds are shown as separate cards and charts, not combined into one figure, so any gap between them stays visible.

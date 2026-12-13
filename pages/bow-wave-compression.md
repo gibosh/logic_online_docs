@@ -6,7 +6,6 @@ audience: external
 status: draft
 version: 1.2.0
 last-reviewed: 2026-09-08
-blocked-reason: Content below is corrected from direct code analysis but has not yet been checked against the running app. Confirm chart interaction and hover/tooltip behaviour before promoting to complete.
 ---
 
 Work that should happen steadily over time sometimes gets pushed later and later, re-sequenced instead of resourced, until it piles up into an unrealistic crunch near the end of the project. By the time this shows in a normal Gantt view, it's often too late to add the crews, plant or subcontractor capacity needed to absorb it.

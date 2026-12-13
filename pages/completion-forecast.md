@@ -6,7 +6,6 @@ audience: external
 status: draft
 version: 2.0.1
 last-reviewed: 2026-09-23
-blocked-reason: Full rewrite following a ground-up engine change (LUSB-1249, 2026-09-16) – this page now shares its calculation engine with Forecast Confidence rather than running its own. The previously-documented "What's driving the programme" section (driving-path activities grouped by category) could not be found anywhere in the current source and appears to have been removed in this rewrite – flagged in workspace/GAPS.md for PM confirmation before this note is cleared. Content verified against source, not yet screenshot-verified live. Fixed five internal cross-links to Forecast Confidence that were missing the `pages/` prefix every other link on the site uses.
 ---
 
 A project's reported finish date and a projection based on the schedule's own track record often disagree, sometimes by many months. Showing only the reported date hides that gap.
@@ -15,7 +14,7 @@ Completion Forecast puts the two side by side. You see the reported finish date 
 
 The forecast is a rules-based projection from the schedule's update history, not a Monte Carlo simulation, so the same inputs always give the same output, and every step of the projection is documented below.
 
-**Completion Forecast uses the same calculation as [Forecast Confidence](pages/forecast-confidence.md).** Both read the same slip pace, finish window and confidence percentage, which are described in full on that page. This page explains how the projection is built in three steps, and adds a comparison with an older model and a cross-check against Float Burn-down & Earned Schedule.
+**Completion Forecast uses the same calculation as [Forecast Confidence](pages/forecast-confidence.md).** Both read the same slip pace, finish window and confidence percentage, which are described in full on that page. This page explains how the projection is built in three steps, and adds a cross-check against Float Burn-down & Earned Schedule.
 
 ## Report details
 
@@ -31,7 +30,7 @@ Three steps explain how the projection is built:
 
 A **data quality** disclosure ("*N* schedule update(s) excluded") lists any uploaded schedules left out of the analysis and the reason, using the same scope check as [Forecast Confidence](pages/forecast-confidence.md#calculation-and-other-logic).
 
-A collapsed **Legacy v1 comparison** shows an older calculation for reference, and a collapsed **Independent second opinions** section checks the forecast against Float Burn-down & Earned Schedule.
+A collapsed **Independent second opinions** section checks the forecast against Float Burn-down & Earned Schedule.
 
 A methodology note reads: *"Reasoned projection, not Monte Carlo. The model constants are fitted to reference programmes; this view does not apply a self-calibrated residual range."*
 
@@ -66,18 +65,6 @@ The full half-width is applied evenly either side of the central date, with no l
 > Forecast confidence % = 100 × (1 − (width of the range ÷ (months remaining × 0.8 + 8))), rounded, and held between 5% and 95%
 
 The formula and band cut-offs (70% green / 40–69% amber / below 40% red) are the same as Forecast Confidence's. Because both pages run the same calculation on the same schedule history, they show the same confidence percentage for a project.
-
-## Legacy v1 comparison
-
-A collapsed section shows an older version of this projection for reference, labelled: *"This older model uses the worst observed slip rate and is not the headline forecast."* It shows its own central date, range and confidence percentage, calculated differently from the model above:
-
-- Its rate is the **worst sustained rate** in the schedule's history: the highest of the lifetime average slip rate, the rate over the last six updates, and the worst rate recorded at any single update. Steps 1–3 use the weighted pairwise estimate instead.
-- Its range is skewed by a fixed **trust factor of 0.6** instead of being measured from real data:
-
-> Earlier bound = the larger of 0 or (central shift − half-width × 0.6)
-> Later bound = central shift + half-width × (2 − 0.6)
-
-It also applies a fixed cross-project reference-library adjustment to its width, which the main model doesn't use. That's another reason it's kept only as a labelled comparison and not the headline figure.
 
 ## Independent second opinions
 

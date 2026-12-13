@@ -5,7 +5,6 @@ audience: external
 status: draft
 version: 1.6.0
 last-reviewed: 2026-11-23
-blocked-reason: 2026-11-23 – Added Fragnet and Practical Completion (PC); Data Date notes the Not set flag (LUSB-1392); dropped the title-repeating heading. Humanizer rewrite of the prose. 2026-11-13 – EPS Admin replaced by Project Admin; added App Owner (v1.2.36); Archive now covers folders and projects. 2026-10-28 – 2026-10-28 – Added Archive, Folder and the four access roles (permissions release, PR #529; schedule archiving, PR #551). Earlier: Schedule/XER entries updated 2026-09-23 – were XER-only, now reflect the four accepted schedule formats (shipped 2026-09-17).
 ---
 
 Key terms used in Logic+ Online and in this documentation.

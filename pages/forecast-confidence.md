@@ -6,7 +6,6 @@ audience: external
 status: draft
 version: 2.0.0
 last-reviewed: 2026-09-17
-blocked-reason: Full rewrite following a ground-up engine and UI change (LUSB-1249, 2026-09-16). Content verified directly against the current ForecastConfidenceModule source (analyze.ts/predict.ts/series.ts) and its call path, but exact on-screen wording still needs a live-app screenshot before promoting to complete. The previous worked-examples section (specific percentages and dates run through the old formula) has been removed rather than carried forward inaccurately — new worked examples need recalculating against this engine before publishing; see workspace/GAPS.md.
 ---
 
 A reported finish date doesn't tell you at a glance whether it's achievable or optimistic. Some schedules lose about a month of completion date for every month that passes while still looking healthy on paper, because the delay sits in work that hasn't started yet. Others appear to recover, but the recovery came from cutting planned durations and adding logic links, not from progress on site.

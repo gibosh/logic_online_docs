@@ -78,8 +78,8 @@ Bar heights use absolute values so that early and late errors can't cancel out a
 
 Activities already finished at the earlier update are excluded, because their outcome was already known. Windows in which nothing finished are left off the chart instead of showing as zero. The "improving?" reading compares only the first and last points plotted, not a fitted trend line, and needs at least two plotted windows to show a direction.
 
-## Note
+## Reading the results
 
 Activities already due at the earlier update's data date aren't included in the Forecast Accuracy vs Forecast Change chart.
 
-"Timing shift" in the overview is measured as "did the activity's start date move", not as "did a logic relationship change". A start date can also move because of a calendar change or a manual date override, so treat a timing shift as a close approximation of a logic change, not a direct detection of edited relationships.
+A **timing shift** in the overview means the activity's start date moved. Most often that comes from a logic or sequence change, but a calendar change or a manual date override moves a start date too, so check the activity before concluding a relationship was edited.

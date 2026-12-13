@@ -6,7 +6,6 @@ audience: external
 status: draft
 version: 1.2.0
 last-reviewed: 2026-09-08
-blocked-reason: Module 6 is now built (confirmed against current codebase — frontend/src/components/modules/CausesOfChangeModule/, frontend/src/analytics/causesOfChange.ts, with an in-repo README documenting the same calculation). Content below is written from that code and README, but has not yet been checked against the running app — confirm on-screen wording, Gantt rendering, and CSV export before promoting to complete.
 ---
 
 When a group of activities moves later together between schedule updates, something upstream pushed them. A planner often has a hunch about the cause, such as a permit delay, a subcontractor issue or a late decision, but no systematic way to test it or to tell a real trigger event apart from routine monthly re-baselining.
@@ -55,6 +54,6 @@ In full, the order is: standout groups (excess delay ≥ 25 days) first, then hi
 
 **Constraint evidence:** for each activity in a group, the primary and secondary constraints are compared with the previous update. Moving a constraint between primary and secondary with no other change is ignored. A changed constraint counts as *supporting* the movement only when all of these are true: it's a start or finish exact-date or lower-bound type; the activity's relevant start or finish actually moved later; the constraint was added, changed or moved later; and that start or finish lands within one day of the constraint date. Supporting evidence of this kind doesn't prove the constraint caused the movement.
 
-## Important
+## Reading the results
 
 The candidate root cause comes only from the direction of the schedule's logic and from matching date movements. It **isn't proof** of the real-world event that made the first activity move. A permit delay, subcontractor issue or late decision still has to be confirmed by the planner: Logic+ narrows down where in the schedule to look and gives a starting point for that investigation, not a conclusion. Keep this in mind wherever the analysis might be used in a contractual or dispute setting; the module's own on-screen caveat says the same.

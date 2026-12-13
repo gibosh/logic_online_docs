@@ -6,7 +6,6 @@ audience: external
 status: review
 version: 1.2.46
 last-reviewed: 2026-12-14
-blocked-reason: 2026-12-14 – Updated for v1.2.43-v1.2.46 (LUSB-1398/1399/1344, PR #580) against TornadoModule/model.ts and packetModel.ts on origin/main 7404e56: the baseline and simulation now run on the shared CPM engine from the data date with activity calendars, lag calendars and constraints; completed activities are fixed, in-progress activities vary their remaining duration, unstarted ones their full duration; new Scheduling rules note; milestone charts show Plan, P50, P80 and P90 in the header and the plan follows Plan baseline; schedule dropdown shows data date / filename; P6 outgoing links to another project are left out with a note, incoming ones stop the run. Removed 'constraints ignored' and 'Progress is not modelled'. 2026-11-18 – Run section (step 3) rewritten in detail against TornadoModule/model.ts and packetModel.ts at v1.2.40: Analysis (what varies, which result cards show, empty-register and double-counting caveats), Detail (the app's own 'contrast, not a forecast' warning for Full), Iterations (default 2,000, new random seed per run), Plan baseline (exactly what it changes; Forward pass = recalculated from the earliest activity start with planned durations, constraints and progress left out; Schedule finish = latest finish of any activity in the imported file). Added 'Progress is not modelled' (packetModel uses task.duration, forwardPass starts every activity at day 0; actuals, remaining duration and data date unused). Not screenshot-verified. The approved v6 restyle (dropdowns, 'Plan finish taken from') is not built yet – update names when it ships.
 ---
 
 Schedule Risk runs a quantitative schedule risk analysis on your uploaded schedule. This is the Monte Carlo simulation planners usually run in a separate risk tool. It estimates how much uncertainty sits behind the finish date and ranks the risk drivers by how far they move it. Because it works on the same schedule data as the rest of Logic+, you don't need to keep a separate risk spreadsheet in step with the programme.
@@ -117,6 +116,6 @@ An area can rank high on one measure and low on the other. A short, low-uncertai
 
 **Constraints and calendars:** the simulation keeps the schedule's date constraints, activity calendars and relationship lag calendars, so a constrained activity can hold its date while the work around it varies. Each run takes a fresh random seed from the current time, so running again with unchanged inputs gives a slightly different result.
 
-## Note
+## Reading the results
 
-This model doesn't account for correlation between unrelated activities, risks that trigger other risks, or resource constraints. It models schedule logic and duration uncertainty, so treat the ranking as a guide to where to focus attention, alongside a full risk assessment.
+The simulation models schedule logic and duration uncertainty. It doesn't model correlation between unrelated activities, risks that trigger other risks, or resource constraints, so use the ranking to decide where to focus attention, alongside your full risk assessment.

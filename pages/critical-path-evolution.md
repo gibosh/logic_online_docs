@@ -6,7 +6,6 @@ audience: external
 status: draft
 version: 1.2.46
 last-reviewed: 2026-12-14
-blocked-reason: 2026-12-14 – v1.2.46 (5f2de94): only the selected window expands; empty window shows No critical-path activity movements were recorded in this window. Fixed three references to "Gantt Viewer's Delay Analysis mode" (Delay Analysis is its own module now, not a mode of the Gantt Viewer) caught in the 2026-09-25 sitewide drift audit – this page predated the 2026-09-24 module-framing correction and was missed by it since it's an Analytics page, not one of the Delay Analysis pages themselves. Content below is written and corrected from direct code analysis (frontend/src/analytics/impactWindows/, frontend/src/components/modules/CriticalPathEvolutionModule/) but has not yet been checked against the running app. Confirm chart interaction, hover behaviour, and on-screen wording before promoting to complete.
 ---
 
 At any point in a project, one activity, or a chain of activities, drives the finish date: if it slips further, the finish date moves. Which activity that is can change between reporting periods, sometimes without anyone noticing.
@@ -46,6 +45,6 @@ The driving activity in a window often hasn't started yet, so its charge is spli
 
 An activity that has finished has its whole charge counted as actual, and one that hasn't started has its whole charge counted as prospective, so the elapsed-fraction formula applies only to activities in progress.
 
-## Important
+## Reading the results
 
 Most delay in this view is **forecast**: it's delay in activities that haven't started or finished yet, and it hasn't happened in the way that delay in completed work has. The display marks the difference so that forecast delay isn't given the same weight as delay that's already locked in. Bear this in mind if you use the view for a delay claim or dispute.
