@@ -53,7 +53,7 @@ The half-width of the range uses the same formula as Forecast Confidence: a vola
 
 > Half-width (months) = the larger of *(months remaining × (0.15 + 0.25 × volatility score))* or *(2 + 3 × volatility score)*, then narrowed by the square root of (6 ÷ number of updates used, or 2 if fewer than 2)
 
-The volatility score is the same blend of Date bounce, Meaningful plan growth and Schedule pressure described on the Forecast Confidence page. The calculation has no adjustment for a cross-project reference library. (The older model below still has one; it was never driven by real usage data.)
+The volatility score is the same blend of Date bounce, Meaningful plan growth and Schedule pressure described on the Forecast Confidence page. The calculation has no adjustment for a cross-project reference library.
 
 ### Step 3: The bounds, early and late finish
 
