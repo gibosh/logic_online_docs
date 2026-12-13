@@ -4,9 +4,9 @@ route: /module/4/project/:projectId
 title: Critical Path Evolution
 audience: external
 status: draft
-version: 1.2.1
-last-reviewed: 2026-09-25
-blocked-reason: Fixed three references to "Gantt Viewer's Delay Analysis mode" (Delay Analysis is its own module now, not a mode of the Gantt Viewer) caught in the 2026-09-25 sitewide drift audit – this page predated the 2026-09-24 module-framing correction and was missed by it since it's an Analytics page, not one of the Delay Analysis pages themselves. Content below is written and corrected from direct code analysis (frontend/src/analytics/impactWindows/, frontend/src/components/modules/CriticalPathEvolutionModule/) but has not yet been checked against the running app. Confirm chart interaction, hover behaviour, and on-screen wording before promoting to complete.
+version: 1.2.46
+last-reviewed: 2026-12-14
+blocked-reason: 2026-12-14 – v1.2.46 (5f2de94): only the selected window expands; empty window shows No critical-path activity movements were recorded in this window. Fixed three references to "Gantt Viewer's Delay Analysis mode" (Delay Analysis is its own module now, not a mode of the Gantt Viewer) caught in the 2026-09-25 sitewide drift audit – this page predated the 2026-09-24 module-framing correction and was missed by it since it's an Analytics page, not one of the Delay Analysis pages themselves. Content below is written and corrected from direct code analysis (frontend/src/analytics/impactWindows/, frontend/src/components/modules/CriticalPathEvolutionModule/) but has not yet been checked against the running app. Confirm chart interaction, hover behaviour, and on-screen wording before promoting to complete.
 ---
 
 At any point in a project, one activity, or a chain of activities, drives the finish date: if it slips further, the finish date moves. Which activity that is can change between reporting periods, sometimes without anyone noticing.
@@ -20,6 +20,8 @@ It uses the same day-by-day delay maths as [Delay Analysis](pages/delay-analysis
 There are two views, each on its own tab.
 
 **Impact Windows Analysis** has one row per pair of consecutive schedule updates (a "window"). Each row shows the activity or chain that drove the finish-date movement in that window, split into the part already behind the data date (actual) and the part still ahead of it (prospective). Click a window row to expand it into its activities, shown as baseline-against-current movement bars: the faint bar is the previous update, the solid bar this update, coloured differently before and after the data date. Click again to collapse it. Only one window can be expanded at a time.
+
+One window expands at a time. If no critical-path activity moved in a window, the expanded row says so instead of showing bars.
 
 **WBS timeline** lays the same driving-path history across the full reporting period, grouped by work area (the schedule's highest-level WBS breakdown), so you can see which parts of the project have held the critical path over time. Click one schedule row to see its activity-level path, or click up to three rows to overlay them and compare which activities they share and where they differ. Selecting a fourth row drops the oldest selection.
 
