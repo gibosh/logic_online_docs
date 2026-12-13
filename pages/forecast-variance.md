@@ -80,6 +80,6 @@ Activities already finished at the earlier update are excluded, because their ou
 
 ## Note
 
-This is a known product issue, not a problem with your schedule: activities already due or overdue at the earlier update's data date are left out of the Forecast Accuracy vs Forecast Change chart instead of being measured, so the chart can under-represent near-term activities. The 1, 3, 6 and 12-month band boundaries themselves are handled correctly.
+Activities already due at the earlier update's data date aren't included in the Forecast Accuracy vs Forecast Change chart.
 
 "Timing shift" in the overview is measured as "did the activity's start date move", not as "did a logic relationship change". A start date can also move because of a calendar change or a manual date override, so treat a timing shift as a close approximation of a logic change, not a direct detection of edited relationships.

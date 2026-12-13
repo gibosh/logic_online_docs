@@ -72,7 +72,7 @@ Shows the ranked list of candidate activities considered at the selected driving
 | Column | Description |
 |--------|-------------|
 | Rank | Position in the scoring, shown as "Rank *N*". Rank 1 is the selected driving activity for this step. |
-| File no. | Which schedule update the candidate's data came from, numbered from 1 in the order the traceback first used each update. Despite the label, it isn't the file's name, data date or upload order. |
+| File no. | Which schedule update the candidate's data came from, numbered from 1 in the order the traceback first used each update. |
 | Data Date | The data date of the schedule used for this step |
 | Activity ID | Candidate activity ID |
 | Activity Name | Candidate activity name |

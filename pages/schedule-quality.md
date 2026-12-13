@@ -26,8 +26,6 @@ Choose a profile from the dropdown to apply a different standard. The profile ap
 
 The default profile is **DCMA 14-Point Assessment**. Change it to apply a different standard, for example CIOB PP21 Major Projects for large infrastructure contracts that expect the full 15-check standard.
 
-The wording varies slightly by profile and by where it appears. The two CIOB entries appear in the dropdown as above, but the results panel header reads **"CIOB PP21 Stress Test (Standard Projects)"** or **"...(Major Projects)"**. The fourth profile is labelled **"Additional Industry Best Practise Checks"** throughout the app, spelt "Practise" as in the table.
-
 ## Schedule list
 
 The left panel lists every schedule uploaded to the project, one row each, ordered by data date with the oldest first. Each row shows:

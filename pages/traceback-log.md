@@ -37,4 +37,4 @@ In the **Delay Analysis** tab of the Traceback method, once a traceback has fini
 
 The log opens in its own browser tab, separate from the main app. Close the tab or switch back to return to your traceback.
 
-**If you see "Error loading traceback log"** instead, the saved traceback you're opening predates a change on 2026-09-21 to how traceback results are stored, and older saved results can't be read. Run the traceback again to get a result that loads.
+**If you see "Error loading traceback log"** instead, run the traceback again and open the log from the new result.

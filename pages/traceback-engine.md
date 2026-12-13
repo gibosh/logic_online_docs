@@ -125,7 +125,7 @@ Each charge also carries a flag that explains why it was charged:
 
 **New activities.** Where a traceback chain runs through activities that don't exist in the baseline schedule (new scope added since the baseline), Logic+ groups the run of new activities together. It charges the group's *effect* on the finish date, never the new work's own length, to the group's last member, flagged **New fragnet**.
 
-**Resource levelling isn't yet a flag Logic+ can charge.** Delay caused by resource-levelling conflicts is attributed to whichever other flag best fits the date movement, because Logic+ doesn't yet model levelling as a cause of its own. This is a known limitation.
+**Resource levelling.** Delay caused by resource-levelling conflicts is charged to whichever other flag best fits the date movement.
 
 The result is a running delay total, activity by activity, with each charge flagged with its reason. It's shown in the [Delay Attribution panel](pages/gantt-delay-analysis.md#delay-attribution-panel) and the [Cumulative Delay](pages/gantt-delay-analysis.md#cumulative-delay) chart.
 

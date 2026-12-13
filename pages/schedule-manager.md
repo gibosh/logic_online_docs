@@ -83,7 +83,7 @@ Click the pencil (**Edit schedule**) in a schedule's row to:
 
 - Rename it. The **Name** field is a display name only. The original uploaded file name still shows alongside it in the file list.
 - Set or correct its **Data date**.
-- See the **Original data date** Logic+ detected from the file itself. If it couldn't detect one, this reads "Not available in the source file". It also reads that for schedules uploaded before 2026-09-18, even if a data date was detected then, because older uploads weren't backfilled with this detail.
+- See the **Original data date** Logic+ detected from the file itself. If it couldn't detect one, this reads "Not available in the source file". It may also read that for some older uploads.
 - Click **Reset to original** to put the Data date field back to the date in the file, undoing any manual correction. This only updates the field; you still need to click **Save**.
 - Fill in any **custom fields** your project has defined (see below).
 
