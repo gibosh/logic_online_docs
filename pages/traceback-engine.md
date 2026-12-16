@@ -22,7 +22,7 @@ Starting from the activity you select, Logic+ looks at every other activity that
 
 At every step, Logic+ scores a shortlist of real candidates against a fixed set of criteria, and you can see exactly how each one scored in the [Activity Scoring](pages/gantt-delay-analysis.md#activity-scoring) tab.
 
-Most of this page describes the **Default** and **Calibrated** algorithm profiles (formerly "Replica v2.1" and "Calibrated v1", with the same rule sets), which score candidates. The third profile, **Driving Path**, doesn't score at all; the next section covers it.
+Most of this page describes the **Default** and **Calibrated** algorithm profiles, which score candidates. The third profile, **Driving Path**, doesn't score at all; the next section covers it.
 
 ## Driving Path
 

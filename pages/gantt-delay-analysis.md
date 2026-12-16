@@ -66,7 +66,7 @@ The tray is collapsed by default. Click **Expand** to open it. Once a traceback 
 
 ### Activity Scoring
 
-Shows the ranked list of candidate activities considered at the selected driving task's step of the traceback. This tab was previously called "Activity Candidates", and it now includes the **Go To** navigation from the old "Candidate Scoring" tab.
+Shows the ranked list of candidate activities considered at the selected driving task's step of the traceback.
 
 | Column | Description |
 |--------|-------------|

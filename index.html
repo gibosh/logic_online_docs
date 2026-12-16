@@ -21,8 +21,7 @@
     }
 
     /* ── FONT (matches production: Inter) ──
-       Confirmed 2026-09-25 against frontend/src/styles/typography.css in the
-       app repo: production self-hosts "Inter Variable" via @fontsource-
+       Matches the app, which self-hosts "Inter Variable" via @fontsource-
        variable/inter and never uses a weight heavier than 600 (semibold).
        This site has no build step, so Inter is loaded from Google Fonts
        instead of the variable npm package — same typeface, same weights
@@ -66,8 +65,8 @@
       padding: 0;
     }
     .h-toggle:hover { color: #fff; background: rgba(255,255,255,0.08); }
-    /* Icon swap matches production's TopMenu exactly: X (Radix Cross2Icon)
-       when the sidebar is open, burger (production's own Burger.tsx) when
+    /* Icon swap matches the app's top menu: X when the sidebar is open,
+       burger when
        closed — toggled by the .close class on <body>, set in the mounted hook. */
     .h-toggle svg { width: 15px; height: 15px; }
     .h-toggle .h-toggle-burger { display: none; }
@@ -366,7 +365,7 @@
   <div id="app">Loading…</div>
 
   <script>
-    // Sidebar module icons — Lucide icons, matching production's SideMenu.tsx exactly
+    // Sidebar module icons: Lucide icons, matching the app's side menu
     // (chart-gantt / route / chart-no-axes-combined / files / folders).
     var _sidebarIcons = {
       '#/pages/gantt-viewer': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h8"/><path d="M12 16h6"/><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M8 11h7"/></svg>',

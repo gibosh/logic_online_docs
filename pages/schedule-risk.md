@@ -85,7 +85,7 @@ For a Primavera P6 file that's part of a multi-project export, Logic+ forecasts 
 - Links **from** this project to activities in another project are left out, and a note says how many. The selected project can still be forecast.
 - A link **into** this project from another project stops the analysis, because the simulation would need the other project's dates. The same applies to an As Late As Possible activity with a successor in another project. The message names the activity.
 
-If you uploaded such a file before 27 November 2026, upload it again in Schedule Manager so Logic+ reads its calendars and cross-project links with the current version.
+If a multi-project file was uploaded some time ago and the analysis stops or looks wrong, upload it again in Schedule Manager so Logic+ reads its calendars and cross-project links afresh.
 
 ## Calculation and other logic
 

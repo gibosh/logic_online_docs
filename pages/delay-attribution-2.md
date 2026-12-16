@@ -17,7 +17,7 @@ For how the Traceback method builds the chain of activities in the first place, 
 
 ## The eight attribution categories
 
-Every day of movement at Practical Completion is charged to exactly one of eight categories, or, in a few cases of an exact tie, to more than one at once (see [T-07, Concurrent drivers, exact tie](#family-t--how-delay-travels-to-completion-12-situations) below). Seven of the eight are applied today, under the column names shown in the [Delay Attribution panel](pages/gantt-delay-analysis.md#delay-attribution-panel) (second column). See [How the Traceback method works](pages/traceback-engine.md#worked-examples) for what each looks like in practice.
+Every day of movement at Practical Completion is charged to exactly one of eight categories, or, in a few cases of an exact tie, to more than one at once (see [T-07, Concurrent drivers, exact tie](#family-t) below). Seven of the eight are applied today, under the column names shown in the [Delay Attribution panel](pages/gantt-delay-analysis.md#delay-attribution-panel) (second column). See [How the Traceback method works](pages/traceback-engine.md#worked-examples) for what each looks like in practice.
 
 | Category (spec name) | Shown on screen as | What it means |
 |---|---|---|
@@ -479,7 +479,7 @@ A-01, 02, 05, 07, 09, 12, 13, 18, 20, 24, 25, 26, 29 and 31 are the base scenari
 
 </details>
 
-<details>
+<details id="family-t">
 <summary><strong>Family T — How delay travels to completion (12 situations)</strong></summary>
 
 What caused a delay, and how it reaches Practical Completion, are two separate questions answered in turn. Delay moves along the driving path, the hand-over point depends on the relationship type, and the charge reaches PC still attributed to where it started.

@@ -28,7 +28,7 @@ Expanding an event opens a timeline comparing the previous update with the curre
 - relationship arrows between connected activities, on by default, with a toggle to hide them and a second toggle to show or hide the `FS`/`SS`/`FF`/`SF` label on each arrow;
 - an **Export event CSV** button for that event, and an **Export all CSV** button next to the filters, which exports every event found, including any hidden by the filters.
 
-Above the event list, three controls filter and order the events: **Minimum change days** (defaults to the most recent update's typical delay), **Minimum activities affected** (defaults to 2) and **Order events** (defaults to the built-in ranking; the alternatives are start date, activity-days impact, delay duration and activity count). A **Show** selector chooses which reference lines appear on the expanded timeline: data date, baseline (previous-update) dates, both or neither.
+Above the event list, three controls filter and order the events: **Minimum change days** (defaults to the most recent update's typical delay, or to the largest group's delay if that is smaller, so at least one event shows when the page opens), **Minimum activities affected** (defaults to 2) and **Order events** (defaults to the built-in ranking; the alternatives are start date, activity-days impact, delay duration and activity count). A **Show** selector chooses which reference lines appear on the expanded timeline: data date, baseline (previous-update) dates, both or neither.
 
 ## Calculation and other logic
 

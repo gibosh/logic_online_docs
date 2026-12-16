@@ -1,6 +1,6 @@
 /* Docs restyle — shared layout and components.
-   Aligned to the Logic+ Online design system (frontend/src/styles/color.css,
-   misc.css, typography.css, components/Button, LoginPage): blue is the
+   Aligned to the Logic+ Online design system (colours, type, buttons and the
+   login page): blue is the
    interaction colour, teal is the brand accent (logo, eyebrows), buttons and
    inputs have 4px corners, cards 8px. Light values live here; midnight.css
    (dark mode) overrides the semantic tokens. */

@@ -64,7 +64,7 @@ Logic+ emails you a verification link. Click it, then return to Logic+. If you c
 
 Once your email is verified, Logic+ **creates your Team trial automatically**. The **Start your Team trial** screen shows *"Creating your Team trial…"*, and there's no checkout or form to fill in:
 
-- Your **workspace is named after your email domain**. For example, someone signing up as `joe.emery@lware.com` gets a workspace called "lware", and their name is taken from the first part of their email address.
+- Your **workspace is named after your email domain**. For example, someone signing up as `sam.taylor@example.com` gets a workspace called "example", and their name is taken from the first part of their email address.
 - You get **five licences for 30 days**, and you're the workspace's **Owner**.
 
 When the trial is ready, you're taken to **[All projects](pages/all-projects.md)**. If the screen says your workspace is "still being set up", click **Try again**. Starting the trial again resumes the same trial, so you won't get a second one.
