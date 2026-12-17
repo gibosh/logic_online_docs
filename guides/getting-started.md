@@ -35,9 +35,9 @@ A project belongs to the workspace it was created in, and the two never mix: a p
 3. **Wait for processing.** The status shows **Processing…** while Logic+ reads the file, then **Ready**. If the **Data date** column shows **Not set**, add the date in **Edit schedule** before running analyses (see [Schedule Manager](pages/schedule-manager.md#schedules-without-a-data-date)).
 4. **Explore the views.** Use the left-hand navigation to move between modules.
 
-**Prefer to watch?** A short video covers the same steps:
+**Prefer to watch?** This short clip covers the same steps:
 
-<iframe width="100%" style="max-width:640px;aspect-ratio:16/9" src="https://www.youtube.com/embed/Q-hTNdksTDs" title="Logic+ Online Overview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+![Creating a project, uploading schedules and opening the modules in Logic+ Online](images/getting-started/quick-start.gif ':size=720')
 
 ## The modules
 

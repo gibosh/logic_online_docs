@@ -60,6 +60,28 @@ Each day of movement at Practical Completion is charged to one of seven categori
 
 > **Go to [Delay Attribution Scenarios](pages/delay-attribution-2.md)** for every scenario with a diagram, the rule behind it and a worked charge table.
 
+## Reviewing a traceback
+
+When a traceback finishes, the tray opens with no activity selected. These steps show how to read the result.
+
+**Quick steps**
+
+![Reviewing a traceback](images/review-traceback/review-traceback.gif ':size=720')
+
+1. Open **Cumulative Delay** to see how the delay built up along the traceback path.
+
+2. Hover over a point to see the delay at that activity.
+
+3. Click a point to select that activity. Its row is highlighted and the tray loads its details.
+
+4. Click **Explain delay** on the activity's row to see why Logic+ charged it with delay.
+
+5. Scroll down in the explanation for the scenario and the calculation behind that delay, then click **Dismiss**.
+
+6. Open **Driving path** to see the chain of driving activities that leads to the selected activity.
+
+The sections below describe each tab in the tray.
+
 ## Delay Analysis tray
 
 The tray is collapsed by default. Click **Expand** to open it. Once a traceback has run, you can reopen the tray even when no activity is selected. The tray has four tabs, and its header shows the selected activity's ID.

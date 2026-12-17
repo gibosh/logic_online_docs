@@ -119,6 +119,7 @@
       * [While a traceback is running](pages/gantt-delay-analysis?id=while-a-traceback-is-running)
       * [The Gantt chart in the Delay Analysis tab](pages/gantt-delay-analysis?id=the-gantt-chart-in-the-delay-analysis-tab)
       * [Delay Attribution panel](pages/gantt-delay-analysis?id=delay-attribution-panel)
+      * [Reviewing a traceback](pages/gantt-delay-analysis?id=reviewing-a-traceback)
       * [Delay Analysis tray](pages/gantt-delay-analysis?id=delay-analysis-tray)
       * [Delay Analysis tab controls](pages/gantt-delay-analysis?id=delay-analysis-tab-controls)
       * [Restarting a traceback](pages/gantt-delay-analysis?id=restarting-a-traceback)

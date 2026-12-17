@@ -16,6 +16,24 @@ For how the algorithm chooses each activity, see [How the Traceback method works
 
 ## Running a traceback
 
+**Quick steps**
+
+![Starting a traceback](images/start-traceback/start-traceback.gif ':size=720')
+
+1. Open **Delay Analysis** and choose **Delay Analysis in Schedule Viewer**.
+
+2. The **Traceback Setup** tab opens. The baseline and comparison schedules are at the top of the screen.
+
+3. Search for the start activity by its ID or name, for example 04220.
+
+4. Select the activity from the list. It is highlighted in the Gantt chart.
+
+5. Click **Start Traceback**. A progress panel shows each stage.
+
+6. When it finishes, the traceback path is highlighted on the chart and the results tray opens below it.
+
+The steps below cover each choice in more detail, including the optional ones.
+
 ### Step 1 – Select a start activity
 
 The start activity is the delayed end point you want to trace back from, usually the project completion milestone or another critical end point.

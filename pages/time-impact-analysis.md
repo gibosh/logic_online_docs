@@ -52,6 +52,22 @@ You build fragnets in the tray at the bottom of the screen, on the **Fragnet Det
 - Click **+ New Fragnet**.
 - Use the add-fragnet button on an activity's row in the activity list (*Add fragnet after [activity ID]*). The new fragnet starts at that activity. This button is available in the **Full Network** and **Driving Path** views.
 
+**Quick steps**
+
+![Adding a fragnet](images/add-fragnet/add-fragnet.gif ':size=720')
+
+1. Select the activity the delay event follows. Use the search box, or click the activity in the chart.
+
+2. Click **+ New Fragnet**. A new fragnet row opens.
+
+3. Enter a name for the fragnet.
+
+4. Enter the first activity's name and its duration in working days.
+
+5. Click **Add activity to fragnet**, then add the next activity in the same way.
+
+6. Click **Save**. The fragnet appears in the list.
+
 The tray lists your fragnets in a table with these columns:
 
 | Column | What it is |
@@ -80,9 +96,27 @@ Your fragnets are stored in your browser, so they're still there when you come b
 
 ### Running the analysis
 
+**Quick steps**
+
+![Running a time impact analysis](images/run-tia/run-tia.gif ':size=720')
+
+1. Tick **Include** on each fragnet you want in the result, then click **Analyse Target**. The Gantt chart marks the target activity's original finish and its new finish.
+
+2. Scroll to the target activity to see its finish move because of the fragnets.
+
 You can have several fragnets at once; tick **Include** on the ones you want in the result. Changes don't recalculate straight away, so edit as much as you like, then click **Analyse Target** to update the results. While changes are waiting, a message reads *"Changes ready to analyse. Select Analyse Target to update results."* If a fragnet activity has an invalid duration, it reads *"Fix invalid durations before analysing."* and the analysis won't run until you fix it.
 
 ## Reading the result
+
+**Quick steps**
+
+![Reading a time impact analysis](images/analyse-tia/analyse-tia.gif ':size=720')
+
+1. Open **Completion & Comparison**. Three figures show the original finish, the finish after the fragnets and the movement in calendar days.
+
+2. Select **Moved Only** to list only the activities the fragnets moved.
+
+3. Select **Charged** to see the delay charged to each affected activity.
 
 Open the **Completion & Comparison** tab. A strip of three figures shows:
 

@@ -52,6 +52,18 @@ Each folder row has an actions menu (**...**) with these options:
 
 Click **New project**, or **Add project** on a folder's row to create the project inside that folder. Give it a **Name**. Logic+ suggests a **Project code** as you type, and you can overwrite it before saving. Optionally choose a **Folder** to file it under. The default, **None**, puts it under Unassigned projects. You become the project's **Owner**.
 
+**Quick steps**
+
+![Creating a project](images/create-project/create-project.gif ':size=720')
+
+1. Open **All projects** and click **New project**.
+
+2. Enter a name. Logic+ suggests a project code, and you can change it.
+
+3. Choose the folder the project belongs in, or leave it as **None**.
+
+4. Click **Save**. The project appears in the list.
+
 Each project row has icon buttons for its actions (hover for the name):
 
 - **Edit project** (the pencil) renames the project or moves it to a different folder. The project code is fixed once the project is created.

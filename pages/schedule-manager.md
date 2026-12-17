@@ -30,6 +30,16 @@ Each row is one uploaded schedule. The columns, left to right, are a selection c
 
 Drag a file onto the page, or click **Upload** to browse for one. You can select several files at once, and they upload one after another.
 
+**Quick steps**
+
+![Uploading schedules](images/upload-schedules/upload-schedules.gif ':size=720')
+
+1. Open **Schedule Manager** for the project.
+
+2. Click **Upload** and choose your schedule files. You can select several at once, and they are listed as they are added.
+
+3. Each file shows its status while Logic+ reads it: **Queued**, **Uploading…**, then **Ready**.
+
 **Supported formats:** `.xer` (Primavera P6), `.mpp` (Microsoft Project), `.pp` (Asta Powerproject) and `.xml` (MSPDI). Logic+ checks the file name against these formats and rejects anything else with the message *"Use XER, MPP, Asta PP or MSPDI XML files."*
 
 **Maximum file size:** 100 MB per file.
